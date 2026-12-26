@@ -1,0 +1,10 @@
+numpy>=1.26,<2.0
+pandas>=2.2,<3.0
+# The saved models in artifacts/ only load reliably with this version
+scikit-learn==1.4.2
+matplotlib>=3.7
+seaborn>=0.13
+tqdm>=4.66
+joblib>=1.3
+jinja2>=3.1
+jupyter>=1.0

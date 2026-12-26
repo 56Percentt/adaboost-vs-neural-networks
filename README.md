@@ -79,13 +79,15 @@ adaboost-vs-neural-networks/
 ├── artifacts/
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 * `adaboost_vs_neural_network_regression.ipynb` — Main notebook containing the full analysis, explanations, and results
 * `artifacts/` — Saved model artifacts produced by the notebook
 * `LICENSE` — MIT License
 * `README.md` — This file
+* `requirements.txt` — Dependencies, with the scikit-learn version the saved models need
 
 ---
 
@@ -101,8 +103,10 @@ cd adaboost-vs-neural-networks
 Install dependencies:
 
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+pip install -r requirements.txt
 ```
+
+Use Python 3.10–3.12. The saved models in `artifacts/` were created with scikit-learn 1.4.2 and may not load in other versions, so that version is pinned.
 
 Run the notebook:
 
