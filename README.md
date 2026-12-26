@@ -87,7 +87,7 @@ adaboost-vs-neural-networks/
 * `artifacts/` — Saved model artifacts produced by the notebook
 * `LICENSE` — MIT License
 * `README.md` — This file
-* `requirements.txt` — Dependencies, with the scikit-learn version the saved models need
+* `requirements.txt` — Dependencies
 
 ---
 
@@ -106,7 +106,11 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Use Python 3.10–3.12. The saved models in `artifacts/` were created with scikit-learn 1.4.2 and may not load in other versions, so that version is pinned.
+Running the notebook trains both models and saves them again. To load the supplied models in `artifacts/` without retraining, use Python 3.10–3.12 with the versions they were saved with:
+
+```bash
+pip install "scikit-learn==1.4.2" "numpy<2"
+```
 
 Run the notebook:
 
